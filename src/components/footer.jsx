@@ -48,19 +48,21 @@ export default function Footer() {
         </div>
 
         {/* Bottom Bar */}
-        <div className="pt-8 border-t border-white/20 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-white/50">
-          <p>&copy; {new Date().getFullYear()} Ruh Musafir. All rights reserved.</p>
-          <p>
-            Developed by{" "}
-            <a
-              href="https://subhamsarkar.dev"
-              target="_blank"
-              className="text-white/70 hover:text-secondary transition-colors"
-            >
-              Subham Sarkar
-            </a>
-          </p>
-          <div className="flex space-x-6">
+        <div className="pt-8 border-t border-white/20 flex flex-col md:flex-row items-center justify-between text-xs text-white/50">
+          <div className="text-center md:text-left">
+            <p>&copy; {new Date().getFullYear()} Ruh Musafir. All rights reserved.</p>
+            <p className="mt-1">
+              Developed by{" "}
+              <a
+                href="https://subhamsarkar.dev"
+                target="_blank"
+                className="text-white/70 hover:text-secondary transition-colors"
+              >
+                Subham Sarkar
+              </a>
+            </p>
+          </div>
+          <div className="flex space-x-6 mt-4 md:mt-0">
             <a href="#" className="hover:text-white transition-colors">Instagram</a>
             <a href="#" className="hover:text-white transition-colors">Facebook</a>
             <a className="hover:text-white transition-colors" target="_blank" href="/sitemap.xml">Sitemap</a>
